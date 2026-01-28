@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EventBid Pro | Client Showcase</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        .glass { background: rgba(255, 255, 255, 0.05); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.1); }
+        .gradient-text { background: linear-gradient(90deg, #6366f1, #a855f7); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    </style>
+</head>
+<body class="bg-[#0f172a] text-slate-200 font-sans">
+
+    <nav class="p-6 flex justify-between items-center border-b border-slate-800">
+        <h1 class="text-2xl font-bold gradient-text tracking-tight">EventBid Portal</h1>
+        <div class="space-x-6 text-sm font-medium">
+            <span class="text-indigo-400 border-b-2 border-indigo-400 pb-1 cursor-pointer">Live Bids</span>
+          <span
+  onclick="window.location.href='2.html'"
+  class="hover:text-indigo-400 transition cursor-pointer"
+>
+  Post Event
+</span>
+  <span  onclick="window.location.href='index.html'" class="hover:text-indigo-400 transition cursor-pointer">Admin Console</span>
+        </div>
+    </nav>
+
+    <main class="max-w-7xl mx-auto p-8">
+        <header class="mb-12">
+            <h2 class="text-4xl font-extrabold mb-2">Marketplace Overview</h2>
+            <p class="text-slate-400">Manage, bid, and allocate events with complete transparency.</p>
+        </header>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+            <div class="glass p-6 rounded-2xl">
+                <div class="flex items-center space-x-4 mb-4">
+                    <div class="p-3 bg-indigo-500/20 rounded-lg"><i class="fas fa-bullhorn text-indigo-400"></i></div>
+                    <h3 class="font-semibold text-lg">Clients Post</h3>
+                </div>
+                <p class="text-sm text-slate-400">Events are secured with an initial payment and listed on the global board.</p>
+            </div>
+            <div class="glass p-6 rounded-2xl">
+                <div class="flex items-center space-x-4 mb-4">
+                    <div class="p-3 bg-purple-500/20 rounded-lg"><i class="fas fa-gavel text-purple-400"></i></div>
+                    <h3 class="font-semibold text-lg">Organisers Bid</h3>
+                </div>
+                <p class="text-sm text-slate-400">Verified organisers submit proposals. Admins curate the best matches.</p>
+            </div>
+            <div class="glass p-6 rounded-2xl border-indigo-500/50">
+                <div class="flex items-center space-x-4 mb-4">
+                    <div class="p-3 bg-green-500/20 rounded-lg"><i class="fas fa-check-circle text-green-400"></i></div>
+                    <h3 class="font-semibold text-lg">Direct Allocation</h3>
+                </div>
+                <p class="text-sm text-slate-400">Final selection triggers a non-refundable deposit and unlocks the profile.</p>
+            </div>
+        </div>
+
+        <div class="glass rounded-3xl overflow-hidden">
+            <div class="p-6 border-b border-slate-800 flex justify-between items-center">
+                <h3 class="text-xl font-bold">Live Event Board</h3>
+                <button class="bg-indigo-600 hover:bg-indigo-500 text-white px-4 py-2 rounded-xl text-sm transition">
+                    + New Bid Post
+                </button>
+            </div>
+            <table class="w-full text-left">
+                <thead class="bg-white/5 text-slate-400 text-xs uppercase tracking-wider">
+                    <tr>
+                        <th class="px-6 py-4">Event Details</th>
+                        <th class="px-6 py-4">Budget</th>
+                        <th class="px-6 py-4">Bids Received</th>
+                        <th class="px-6 py-4">Status</th>
+                        <th class="px-6 py-4 text-right">Action</th>
+                    </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-800">
+                    <tr class="hover:bg-white/5 transition">
+                        <td class="px-6 py-6">
+                            <div class="font-bold text-white uppercase">Corporate Gala 2026</div>
+                            <div class="text-xs text-slate-500">Mumbai • 500+ Expected</div>
+                        </td>
+                        <td class="px-6 py-6">
+                            <span class="text-indigo-400 font-mono font-bold">₹5,00,000</span>
+                        </td>
+                        <td class="px-6 py-6">
+                            <div class="flex -space-x-2">
+                                <div class="w-8 h-8 rounded-full bg-slate-700 border-2 border-slate-900 flex items-center justify-center text-[10px]">JD</div>
+                                <div class="w-8 h-8 rounded-full bg-indigo-600 border-2 border-slate-900 flex items-center justify-center text-[10px]">AS</div>
+                                <div class="w-8 h-8 rounded-full bg-purple-600 border-2 border-slate-900 flex items-center justify-center text-[10px]">+4</div>
+                            </div>
+                        </td>
+                        <td class="px-6 py-6 text-sm">
+                            <span class="px-3 py-1 bg-green-500/10 text-green-400 rounded-full border border-green-500/20">Active</span>
+                        </td>
+                        <td class="px-6 py-6 text-right">
+                            <button class="text-indigo-400 hover:text-white text-sm font-semibold">View Bids →</button>
+                        </td>
+                    </tr>
+                    <tr class="hover:bg-white/5 transition">
+                        <td class="px-6 py-6">
+                            <div class="font-bold text-white uppercase">Tech Summit Expo</div>
+                            <div class="text-xs text-slate-500">Delhi • 1200+ Expected</div>
+                        </td>
+                        <td class="px-6 py-6">
+                            <span class="text-indigo-400 font-mono font-bold">₹12,50,000</span>
+                        </td>
+                        <td class="px-6 py-6">
+                            <div class="text-sm text-slate-400 italic">Admin Hidden</div>
+                        </td>
+                        <td class="px-6 py-6 text-sm">
+                            <span class="px-3 py-1 bg-yellow-500/10 text-yellow-400 rounded-full border border-yellow-500/20">Pending Admin</span>
+                        </td>
+                        <td class="px-6 py-6 text-right">
+                            <button class="text-slate-500 cursor-not-allowed text-sm font-semibold">Locked</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <footer class="mt-12 p-8 border-t border-slate-800 text-center text-slate-500 text-sm">
+        &copy; 2026 EventBid Management System • Developed for Professional Workflow
+    </footer>
+
+</body>
+</html>

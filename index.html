@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Control Center | EventBid Pro</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        .glass { background: rgba(255, 255, 255, 0.05); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.1); }
+        .status-pill { font-size: 0.7rem; padding: 2px 8px; border-radius: 99px; font-weight: 700; text-transform: uppercase; }
+        .admin-gradient { background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%); }
+    </style>
+</head>
+<body class="bg-[#0f172a] text-slate-200 font-sans min-h-screen">
+
+    <div class="flex">
+        <aside class="w-64 min-h-screen border-r border-slate-800 p-6 hidden lg:block">
+            <h1 class="text-xl font-bold text-indigo-400 mb-10 tracking-tight">Admin Console</h1>
+            <nav class="space-y-4 text-sm">
+                <div class="text-indigo-400 bg-indigo-500/10 p-3 rounded-lg flex items-center">
+                    <i class="fas fa-th-large mr-3"></i> Dashboard
+                </div>
+                <div onclick="window.location.href='6.html'"  class="text-slate-400 hover:text-white p-3 rounded-lg flex items-center cursor-pointer transition">
+                    <i class="fas fa-list mr-3"></i> Active Bids
+                </div>
+                  <div onclick="window.location.href='1.html'"  class="text-slate-400 hover:text-white p-3 rounded-lg flex items-center cursor-pointer transition">
+                    <i class="fas fa-list mr-3"></i> EventBid Portal
+                </div>
+                 <div onclick="window.location.href='2.html'" class="text-slate-400 hover:text-white p-3 rounded-lg flex items-center cursor-pointer transition">
+                    <i   class="fas fa-user-shield mr-3"></i> Post A Bid
+                </div>
+                <div onclick="window.location.href='5.html'" class="text-slate-400 hover:text-white p-3 rounded-lg flex items-center cursor-pointer transition">
+                    <i   class="fas fa-user-shield mr-3"></i> Organiser Portal
+                </div>
+                <div class="text-slate-400 hover:text-white p-3 rounded-lg flex items-center cursor-pointer transition">
+                    <i class="fas fa-wallet mr-3"></i> Payment Logs
+                </div>
+                 <div onclick="window.location.href='7.html'" class="text-slate-400 hover:text-white p-3 rounded-lg flex items-center cursor-pointer transition">
+                    <i class="fas fa-wallet mr-3"></i> Event Allocated
+                </div>
+            </nav>
+        </aside>
+
+        <main class="flex-1 p-8">
+            <header class="flex justify-between items-center mb-10">
+                <div>
+                    <h2 class="text-2xl font-bold text-white">Master Oversight</h2>
+                    <p class="text-slate-400 text-sm">Reviewing all portal activity and bid visibility.</p>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <span class="text-xs text-slate-500 italic">Admin Session: Sajal Jaiswal</span>
+                    <div  onclick="window.location.href='4.html'" class="w-10 h-10 rounded-full bg-indigo-600 border border-indigo-400 flex items-center justify-center font-bold">A</div>
+                </div>
+            </header>
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-4 mb-8">
+                <div class="glass p-4 rounded-xl">
+                    <p class="text-slate-500 text-xs uppercase font-bold">Total Revenue</p>
+                    <p class="text-2xl font-bold text-green-400">₹85,400</p>
+                </div>
+                <div class="glass p-4 rounded-xl">
+                    <p class="text-slate-500 text-xs uppercase font-bold">Pending Securing Fee</p>
+                    <p class="text-2xl font-bold text-yellow-400">12</p>
+                </div>
+                <div class="glass p-4 rounded-xl">
+                    <p class="text-slate-500 text-xs uppercase font-bold">Active Organisers</p>
+                    <p class="text-2xl font-bold text-indigo-400">48</p>
+                </div>
+                <div class="glass p-4 rounded-xl">
+                    <p class="text-slate-500 text-xs uppercase font-bold">Bids Hidden</p>
+                    <p class="text-2xl font-bold text-red-400">05</p>
+                </div>
+            </div>
+
+            <div class="glass rounded-2xl overflow-hidden border-indigo-500/20 shadow-2xl">
+                <div class="p-5 border-b border-slate-800 bg-white/5 flex justify-between items-center">
+                    <h3 class="font-bold text-slate-300">All Marketplace Activities</h3>
+                    <div class="flex space-x-2">
+                        <input type="text" placeholder="Search events..." class="bg-slate-900 border border-slate-700 text-xs px-4 py-2 rounded-lg focus:outline-none focus:border-indigo-500">
+                    </div>
+                </div>
+                <table class="w-full text-left">
+                    <thead class="text-slate-500 text-[11px] uppercase bg-slate-900/50">
+                        <tr>
+                            <th class="px-6 py-4">Event & Client</th>
+                            <th class="px-6 py-4">Initial Payment</th>
+                            <th class="px-6 py-4">Current Bids</th>
+                            <th class="px-6 py-4">Visibility</th>
+                            <th class="px-6 py-4">Final Allocation</th>
+                            <th class="px-6 py-4 text-center">Admin Controls</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-800 text-sm">
+                        <tr>
+                            <td class="px-6 py-4">
+                                <div class="font-semibold text-white">Luxury Wedding Expo</div>
+                                <div class="text-[10px] text-indigo-400">Client ID: #C-902</div>
+                            </td>
+                            <td class="px-6 py-4">
+                                <span class="status-pill bg-green-500/20 text-green-400">Verified</span>
+                            </td>
+                            <td class="px-6 py-4">08 Organisers</td>
+                            <td class="px-6 py-4">
+                                <span class="text-xs text-slate-300"><i class="fas fa-eye text-indigo-400 mr-1"></i> Public</span>
+                            </td>
+                            <td class="px-6 py-4 text-slate-500 italic text-xs">Awaiting Selection</td>
+                            <td class="px-6 py-4 text-center">
+                                <button class="bg-red-500/10 hover:bg-red-500/20 text-red-500 text-xs px-3 py-1 rounded transition">Hide Bid</button>
+                            </td>
+                        </tr>
+                        <tr class="bg-white/[0.02]">
+                            <td class="px-6 py-4">
+                                <div class="font-semibold text-white">Pharma Product Launch</div>
+                                <div class="text-[10px] text-indigo-400">Client ID: #C-881</div>
+                            </td>
+                            <td class="px-6 py-4">
+                                <span class="status-pill bg-green-500/20 text-green-400">Verified</span>
+                            </td>
+                            <td class="px-6 py-4">03 Organisers</td>
+                            <td class="px-6 py-4">
+                                <span class="text-xs text-red-400"><i class="fas fa-eye-slash mr-1"></i> Hidden</span>
+                            </td>
+                            <td class="px-6 py-4">
+                                <div class="text-[11px] font-bold text-white">Apex Events Pvt. Ltd.</div>
+                                <div class="text-[10px] text-green-500 font-bold">Deposit Paid (₹50k)</div>
+                            </td>
+                            <td class="px-6 py-4 text-center">
+                                <button class="bg-indigo-500/10 hover:bg-indigo-500/20 text-indigo-400 text-xs px-3 py-1 rounded transition">Unarchive</button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+
+</body>
+</html>
